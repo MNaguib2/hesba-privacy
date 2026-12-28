@@ -1,427 +1,98 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" lang="ar" content="سياسة الخصوصية لتطبيق حِسبة HESBA لإدارة المتاجر والعمل التجاري.">
-  <meta name="description" lang="en" content="Privacy Policy for HESBA, a retail and business management application.">
-  <meta name="theme-color" content="#002970">
-  <title>سياسة الخصوصية | حِسبة HESBA</title>
-  <style>
-    :root {
-      --navy: #002970;
-      --navy-dark: #001e52;
-      --blue: #1d4ed8;
-      --green: #087b55;
-      --ink: #172033;
-      --muted: #5d6678;
-      --line: #dfe5ef;
-      --surface: #ffffff;
-      --background: #f4f7fb;
-      --soft-blue: #edf4ff;
-      --shadow: 0 8px 28px rgba(21, 45, 82, 0.08);
-      --radius: 8px;
-    }
-
-    * { box-sizing: border-box; }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      margin: 0;
-      min-width: 280px;
-      background: var(--background);
-      color: var(--ink);
-      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
-      line-height: 1.85;
-    }
-
-    button, a { font: inherit; }
-
-    .topbar {
-      background: var(--navy);
-      color: #fff;
-      border-bottom: 3px solid #55a8ff;
-    }
-
-    .topbar-inner {
-      width: min(1120px, calc(100% - 32px));
-      min-height: 86px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-    }
-
-    .brand { display: flex; align-items: center; gap: 12px; }
-
-    .brand-mark {
-      width: 44px;
-      height: 44px;
-      display: block;
-      object-fit: contain;
-      border: 2px solid rgba(255, 255, 255, 0.75);
-      border-radius: 8px;
-      background: #fff;
-      flex: 0 0 auto;
-    }
-
-    .brand-name { font-size: 21px; font-weight: 800; line-height: 1.2; }
-    .brand-tagline { margin-top: 3px; font-size: 13px; opacity: 0.82; }
-
-    .language-switch {
-      min-width: 92px;
-      min-height: 42px;
-      border: 1px solid rgba(255, 255, 255, 0.55);
-      border-radius: 6px;
-      background: transparent;
-      color: #fff;
-      cursor: pointer;
-      font-weight: 700;
-      transition: background 160ms ease, color 160ms ease;
-    }
-
-    .language-switch:hover,
-    .language-switch:focus-visible {
-      background: #fff;
-      color: var(--navy);
-      outline: none;
-    }
-
-    .hero {
-      width: min(1120px, calc(100% - 32px));
-      margin: 28px auto 20px;
-      padding: 30px;
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-    }
-
-    .hero h1 { margin: 0 0 8px; color: var(--navy); font-size: clamp(26px, 5vw, 40px); line-height: 1.35; }
-    .hero p { margin: 4px 0; color: var(--muted); }
-
-    .meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px 18px;
-      margin-top: 18px;
-      font-size: 14px;
-    }
-
-    .meta span {
-      background: var(--soft-blue);
-      color: var(--navy-dark);
-      padding: 6px 10px;
-      border-radius: 6px;
-    }
-
-    main {
-      width: min(1120px, calc(100% - 32px));
-      margin: 0 auto 48px;
-    }
-
-    .policy-section {
-      margin-bottom: 16px;
-      padding: 24px 28px;
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      box-shadow: 0 4px 16px rgba(21, 45, 82, 0.04);
-      scroll-margin-top: 16px;
-    }
-
-    .policy-section h2 {
-      margin: 0 0 12px;
-      color: var(--navy);
-      font-size: 20px;
-      line-height: 1.45;
-    }
-
-    .policy-section h3 {
-      margin: 18px 0 6px;
-      color: var(--navy-dark);
-      font-size: 17px;
-    }
-
-    .policy-section p { margin: 8px 0; }
-
-    .policy-section ul {
-      margin: 8px 0;
-      padding-inline-start: 22px;
-    }
-
-    .policy-section li { margin: 5px 0; }
-
-    .notice {
-      margin-top: 12px;
-      padding: 12px 14px;
-      border-inline-start: 4px solid var(--green);
-      background: #effaf5;
-      color: #205c47;
-      border-radius: 4px;
-    }
-
-    .contact-details {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 10px;
-      margin-top: 12px;
-    }
-
-    .contact-card {
-      min-width: 0;
-      padding: 12px;
-      background: var(--soft-blue);
-      border-radius: 6px;
-      overflow-wrap: anywhere;
-    }
-
-    .contact-card strong { display: block; color: var(--navy); }
-
-    footer {
-      background: var(--navy-dark);
-      color: rgba(255, 255, 255, 0.86);
-      text-align: center;
-      padding: 22px 16px;
-      font-size: 14px;
-    }
-
-    .back-to-top {
-      position: fixed;
-      inset-inline-end: 18px;
-      bottom: 18px;
-      width: 46px;
-      height: 46px;
-      border: 0;
-      border-radius: 50%;
-      background: var(--navy);
-      color: #fff;
-      box-shadow: 0 8px 20px rgba(0, 41, 112, 0.28);
-      cursor: pointer;
-      opacity: 0;
-      pointer-events: none;
-      transform: translateY(10px);
-      transition: opacity 180ms ease, transform 180ms ease;
-      z-index: 20;
-    }
-
-    .back-to-top.visible {
-      opacity: 1;
-      pointer-events: auto;
-      transform: translateY(0);
-    }
-
-    [lang="en"] { line-height: 1.72; }
-    html[lang="en"] body { font-family: Inter, "Segoe UI", Tahoma, Arial, sans-serif; }
-
-    @media (max-width: 640px) {
-      .topbar-inner, .hero, main { width: min(100% - 20px, 1120px); }
-      .topbar-inner { min-height: 76px; }
-      .brand-mark { width: 40px; height: 40px; }
-      .brand-name { font-size: 18px; }
-      .brand-tagline { display: none; }
-      .language-switch { min-width: 82px; }
-      .hero { margin-top: 16px; padding: 20px; }
-      .policy-section { padding: 20px 18px; }
-      .contact-details { grid-template-columns: 1fr; }
-    }
-
-    @media print {
-      .topbar, .language-switch, .back-to-top { display: none; }
-      body { background: #fff; }
-      .hero, .policy-section { box-shadow: none; border-color: #bbb; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="سياسة الخصوصية لتطبيق حِسبة HESBA لإدارة المتاجر والأعمال.">
+<meta name="theme-color" content="#002970">
+<title>سياسة الخصوصية | حِسبة HESBA</title>
+<style>
+:root{--navy:#002970;--dark:#001e52;--blue:#1d4ed8;--ink:#172033;--muted:#5d6678;--line:#dfe5ef;--bg:#f4f7fb;--soft:#edf4ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-width:280px;background:var(--bg);color:var(--ink);font:16px/1.85 "Segoe UI",Tahoma,Arial,sans-serif}
+.topbar{background:var(--navy);color:white;border-bottom:3px solid #55a8ff}.topbar-inner{width:min(1080px,calc(100% - 32px));min-height:78px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px}.mark{width:54px;height:54px;display:block;object-fit:cover;border-radius:12px;box-shadow:0 2px 8px #00143b55}
+.brand-name{font-size:21px;font-weight:800}.tagline{font-size:13px;opacity:.8}.lang{min-height:42px;padding:0 16px;border:1px solid #ffffff88;border-radius:7px;background:transparent;color:white;cursor:pointer;font-weight:700}
+.lang:hover{background:white;color:var(--navy)}.hero,main{width:min(1080px,calc(100% - 32px));margin:24px auto}.hero,.section{background:white;border:1px solid var(--line);border-radius:10px;box-shadow:0 5px 20px #152d5210}
+.hero{padding:28px}.hero h1{margin:0;color:var(--navy);font-size:clamp(27px,5vw,38px)}.hero p{color:var(--muted);margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px;font-size:14px}.meta span,.contact{background:var(--soft);padding:7px 11px;border-radius:6px}
+.section{padding:22px 26px;margin-bottom:15px}.section h2{font-size:20px;color:var(--navy);margin:0 0 10px}.section p{margin:8px 0}.section li{margin:5px 0}a{color:var(--blue);overflow-wrap:anywhere}
+.contacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}.contact strong{display:block;color:var(--navy)}
+footer{background:var(--dark);color:#fffd;text-align:center;padding:22px 12px;font-size:14px}
+#top{position:fixed;bottom:18px;inset-inline-end:18px;width:46px;height:46px;border:0;border-radius:50%;background:var(--navy);color:white;font-size:22px;cursor:pointer;display:none}
+[lang=en]{line-height:1.72}html[lang=en] body{font-family:Inter,"Segoe UI",Arial,sans-serif}
+@media(max-width:640px){.topbar-inner,.hero,main{width:calc(100% - 20px)}.tagline{display:none}.brand-name{font-size:18px}.hero{padding:20px}.section{padding:19px 17px}.contacts{grid-template-columns:1fr}}
+@media print{.topbar,.lang,#top{display:none}.hero,.section{box-shadow:none}}
+</style>
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div class="brand" aria-label="HESBA">
-        <img class="brand-mark" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAYAAAAehFoBAAAQAElEQVR4AYSYeXyU1dXHv88ze/aEJQHCGrYQCCpWVGQRG6soiKIvilBpS0VEoCouUFFc+2prrbb9WK3WVtzXipUWpVRZBAXLjrKvQsgCCSGZJJOZeX/nSYaX+k/nM7+ce88995zfPffc5z4TF0j+V2R2TNL74iSDb0hy3s1Jzp+R5IJb/xMXzkxyGrepPUvjkucbrC2cPztJCkPVPk8+Sicn6VOWJKvTf+chrkZYfL/z9YchtwjO/jFc8zqMfweGPgADpkGfG6Dof6DXdVBkULtoIvSSNBRdD0WToJdQNBmKboReQs8pkj8UboKeQtFUKPoplNwp379SjI/h2iWKOUOx+4Av/B1Srd3vEHYg0g76jocRj0BvBXVyoL4emqIQa4bmJjzptWPQbDohdkbbbFJ6k2brQTYthhaICS1taJLPBvlP5kGfH8HIX0uKg3HBaWXa9vcMwhrI7gaDtPp+IkoGNDbIsQIk5Dgeh3hCMKm+F0xjHgFJIxQ3vch7Osm49DYvZWt9GzNptiZTvj295hv5pJLU9yfKvnYgq7uoipv+2vf/CUfyoM/VUDACmjXRHCRELmEkDWp7QWws1TZC6ltgg83xyIlsi2CLMGnzPL3sUzaeveaa3sZTxC2mZyOS+aNUNhMgnGdcPbQStprtcQl0ukhkFchzIFJJwQibkxSUMR8tFLXzc0nfDMr6pVNWnEXZwBy+byjJpqxvhLJ+Qn9hYKbGDLLtH6asb4gRvYPkhRM4CS3AiFs8g5FOwfoxxe84HLqMBH/kDMKZXaHH5WAGNiGZAIORNdIiiTnQyl0F6R84xcLgdhbWruCBU6t5sDTOQ9f356EbinlwUIwFtZ/x86pl3BfV2OgsHryhNw9eU8iC/IPMr1rCAzVLmRHeSR46G7YDCSXJ4hosTio5nvRBV3FL63QG4W5agZOp+tSKjeRpxMGcGDzSMTr7oswL7WLc/tUM3rKSwY1HObtXDmf3zuOc3rmUVu1i4NaVlGxZQcn21ZQ6xxlclMPgvu0YnJugZN9XlG5cxo/LlzMucBB/vBE80i3gZds4qG2JSipxpgt0hA5DwPHj4rjQ2epWp9RWlEzSml0jK3hE5UAT/ckYD7U/wti63QR1+v25OQRGjcA3oL/cODhOEt+BAwQCfkLhIAHXwT1yBJ9CuCH1LxxKcFAJMiPv+FHujq1jcKhGO9vEadLGwYNieomStLNQoNJwjXBuL3DTwYzEtZVsQn3BVmh626aWJhb0OsXVTQcIO+CmZeAbOBDfsAtwIiFcI1V3EvfUKfzhMIFIxCPuVhzTmIg74OtWSHDo9wgV5OP3+eh2spwn07eQ6bRl2ZKTiunFVcKsr2QR7gKhXGU4S4SbNcEMUttg0vrmwMhqwtTuzdzh7CPNAcJpUNAJ56ILoVCOMCUkDx1Ry4eTnomjBTn+IFRUa4Iy4Qh+H77hF2pHivGFIjiOj6En9/NU4QG8ckgqm5ZVi29E7RI2aX2dH7J74xLKwdsOKwWvdrUqk2ZopK0tJ1ftXM3RJcvZ9slqNi1fy/ZdhziiuUeOxzl0LCY0s3fzPrav3sTWVRvZtGaLsJXNa7dSXh3jQLlwNMaRQHu2n2jmy027WL9pN1vWbWPY+qUQV1lYLK0L45KCR1pKHXZCeSLsBECETuN0VtuImxOtbn08ghsJk5UWIiTsaIjxyd5yHOKE5CIeb+bt7QcpjydJTw+TnRYmobJY1exnx64DhPxJwsEkhw4f4auaJuKRDNmEiKRFWOu2gxbb5Rh4WU6Alyxl3PhY8kz6wyJsHSPsbb2RPBOaYGMi/LuGbP4W7ECgpJgtHQt5uMLht++uYsmytWz+ejeL3vmE332ykUejmWwI53AoksUHwfY8VuHjl8+9x5r129i4dRcvvL6Ux76u5t+FvfH1L2ZNRmfuSxThlYRKDyNm2UxYbHGxckiRTzoibAYGI26DHrTClLQMA7XJED+r70D140+w+LzL2Obm8s3BauY/8RKTZz7K7//yAS0tUb705zCpsQuXRgt5PNGFKtL5eM0ept71B5556SPiCtqSnc/m4T/g0P0Pc0dgAN866egxg/fxeKTii7BHVtISqrbbWi8yMGKpurFJqdoxL44L/ggEMmiXEySsrSaQSXFRkNuubGHGqHpmj6ljzoj9DOrUiBvMIhnMgWA2BLIJpecycEBfxow+j4HFvUnLzCMSSZevEE4wA/xhPMIWX6QwLqchsqYzThp3VSz6irA6HnkztHZKWluViusHVwEcB8fajp/SblHuGX+EuVce4q7L9jCndAvn5FXINASBdNxAGoWdO3D5yIGcNaAHy/fW8PL+eiq0ACcYwXVd8IXBDYqwAx4pcTlNUO3UTmPtpEpCBxCPVKJ1gjdgbQ14DrRCL9sgpiDyGsEORU11A7v3nuRwVZS9e+rZssNP5Qmf3CXJSg8xuHcH+vbIozEjnS+qmvj0JBwdfDZNRT0g4Jcd+oiofFoIT5E074IX23gIpzklRNizlNLLqKRN+A9j+UzpZJtUNzc9xpxx1dx4TjWJE3Ei4QDBhnrip6KM7/IN38s5QNwHdQUd2EOAlb5sdvXoT2O7TtSTRbPOQ1IxzK1H0ostz9LhQUlKSW9MvEwqtivgGWHKMyep700ynWCGmpRMJEkPNHF56THKBlXTOa+ZgvRGsgjTLquAczuFOa9zkoIeHUgOHkG0SzHRQC5NkQI9uQLEyiFR00JCL/AJ+bOdkgaPg63AYqb0Vg6Ih1ciWoQS5noTzMgzltIzNiPB00tnUsbyivhiD3lfYy0Z4QayM6LqF5Ax8hf0mP03esz5kLmP/4rFj07kgwkFPH9tHzolM0mWy0+1UC6/tXE9bluw3wMkpTP/XnyNWd9IGk7r2vQaczGlR7JtomfYZmDsbEyGrQuLe0F8mtNcVQ3VVcSPVdGc6MXRZAmLVjs8taSJl/5Rw1tLDrJu5R66R1QbRxpAtyHHGzVHz9e6JvyKkzD/RtYyaM9di2NIxMD6BrtITiOhGlZwbEJqoj2Tre8RNeJJvEVZSegZWllVx6jRl/HnvdO4+v1bGffRbN6quZ7jyY5kZQTp3D6dwvwM5kwZxDVlRcTqa8nb/SYja1/nB8HVXFb/PNd138eES8/iVDRGwn5x2O45FktJM5IW2+CRb9MbP9kpw1IYwTOJJhLg6ZQNc2CLspPs+lj4m7/iC0S4+2fTeODnc7j37tkMHz6M9nkZ9OiSSe/uWZQWt+Pu/X+nbOuLfBjdw9hrrue2W3/E/ff8lIXzpnPnrCm48vHUn/5JNKb45tuyHVc8I2ZEDcbBsmvSxmQqwsqgtxr1LIvaKtomZWo7O+WFSQs6dM3PJE33/idrdnLd9F8y895nmD3vNyx67X3Kj5azccdxVq4/ypdbK/FnJjjYuIdhGRE+O76Kzes/5eHHn+f2Bc8y5+fPMmves0y67WmWfb6TRML1onoJMmKWoBRSpL2+sp9MtJUE6hhpm3A603HGjijiV3dcwqVDu/Lc/WO49IIikr40Kk86IlbOF1uOsOdQNUcrjtMuo4mRQ3IY0i9EQ1UDsd2VrNn2OeFtzaxav5vNOys055jmHGPd9goqapMk3AjYJWQ7aOQMRs7LprJtbeNksDHZKcPKrJEV+9YTa+TNWAesJUZDfb0OSDPHT9TiaAJuAHSLEczGsH1/Dc8uWsb9//syv/jNazz4+Es8/ezb8J4f9+0ctrxZS03U9WzNnmCW2pngT8fx+emQG6FjXgjXsbgxvEwbuRRZr20cNS6OIpyUkUEKbyUa9IxirN2wh+VrdlDQPoO9ByopLMiiuGd7cFzwBXH9ERqaYM3mb1mx4TCLl29j5VcHWPKvrfxr7R4+/7KcipNJwnqZ9wfDDBnUjanXfI++PfPJyQxz07hBPDJrJL+YPYpZNwyhX3cl4Uyiqfr1+IifylWE2wh6SrW9CS2UFLVn9pSLmHfrpdw/6zJmTx3FwlllDCnuqOdujPy8NKZdey43T7wQe18goEPXszvz5kzgtp+MAb0clQ7sw2Nzr2LcxcUE3QRjLurFQ7NGc07/DlwwKJ+5PxrG5LGl3DT+bBbMGMl9t4xgiMZ0q4DxUUZPS5FFO+xqBG8bvLLQKpTlrDQ/Ey8fxI3jhrBr1z4eefJVNm/bQ05WGmG/bPSy3SHLx9WXFDNmRF/dcGH0xKFbp2ymTriIK0aXYp/iXh24ZdIwzhuYjxtvIDfDR+f8LCL+BJWVVbzy7kpuufdF7n1kEdXVNYz/fgk/u+kCBvTKBS9xiuURl/T4JVGGVQ62EotoShHuWZjDudo+q9vfvriUPyz6lN37jmFPHsf+h9DSgJtoJOAzBwmchOpC78J+YrhOEp9APErAjavvCHEc9R0FTypLiXgTm/Tr5PeLVrDo/XX87s/LmT3/eQ4cLOeKiwcwc/KF5OcqCeJCCm0clWH0MdJxkDND0Ofic13a5eVy6cVDuPHa0QwZ3Nf7MTBx7PncOW000yeNYECfQkr6dWPmlIuZO+0SZkweTW5OJv16FzL/1sv54YRh+P1+Rg4t5v45VzJ8aD/vphxfdhZ3/fQSzRvJ/JlXcNeMsYwaVkpFVQ3hcIji3gV06aiD2VYGmLSECspwQoQdwb5GPMnO3d+yadtBcHzcPOVynljwQ7KzMqita+Dcs/szf/YEJl09HNfnw67X8WPOZ96saygbNYSa2lMiGWLujKtl249jlbX06FbAtBvL6NalIydq6hlxfgl33XIld4vo3FvGcvv0cdw8dSxnlQ6gOQaHj9aw7+Ax8VQSRRLLrkFXtktLPVhmbb9NKYPaU0089sxfmTP/ORa99TFPP/cOw6+8ndFX3clzL33Aex9+ygsvL2b2PU/xg2vu4OEn/syyz9bz4qKPuOy6eYybNJ/X31nG//76DUZecS9Tpj8p+6Wyf55RYxdwz8I/8cpby4RP+OPLH/Hk799k/kPPM/32XzNx2mM89vS7nKhtaOWlMsLjBegcuESPgONqMIH+YLckrp+ahiRvfLSR2x94jUeeXsKhygTb9tRxz6NvMH3uH1j1xTc8NO/HXHDBuTz1x4+ZePNT3Pnga+w83MRn675l5ryXeeLZjzlQ2cKSz3Zz18Pv8sbfNrPjYB0vvLmWWfctYvaCV+XvLR59ZgnPvbqGt/++jaWr9/LNvhPi4RMQJe26kqiDAI3liPC3UjbaiKQGLdtS64UBe7gTyoFQFq2XRQbowghltudIZQN/fOVjdu6rIju3I126die/SyH+cCadu3alW88ehPXbLa99O7p270Rexw76/RYhW+eifX5HfJFcPL+hbElBj0EC8q+bFLucHJWp6IgUWBYTUWg6bsyAk9vA9WlMFvpKA3oC+DrXEyiuJTiwllDpScJnncIfCugC6MWYS86hqqaRPkWFXPH9s1h4x1gmjx9Kh7xMHr7jSh2yMfTq1o4bxp3DL+ddxU3XnkdOdoRxZQO5/ScXhASFBQAAAtdJREFUU9hJhHW4I6X1RM6qIziolkD/GlzFxBUJS5yVgsFxoX6XaOmpo78i/DVWH17b0m+n0teCL/8kgT5VhPpXES6pJKJfGK4TJy87xNkDu3POoJ4UFuTQsV06aSG/ru+TOMkYkZAP10U3ZBrt9XjKyQrqGZ3F0NIuFPfKY0hJZwb376QnQpJISbX8VhIqrvJi+QpOgi4Zr269+kWJjMKp3ZIpws3HoXYDigZG1lbV6KN5QwENi4uoe6eI2ld7cuIvXYk3J9m9v5IXXv8XfxLWrN/Bpq37WLZyM4ePVBBtaOStD9eyWbp6vYes27CLD/6xjhVrtpHQf4e2fn2QV977nMbGKL4WH8df7cLxl3tQ93YRDR8WEfuqAJpFwzIsgWW7bqt0VdZrKwm7s0/thIZ9Ujq0ri6htr5WS47SZSUj2D9Cdh2o5p+f72b7nmpWrdvH5xv28/7STfp/2SHsCfPP1Tt0IXzBF5sO6J1iF68vXq/3i22s+GI37/59k/r/ZuW6vUSbWkA+ceTf6lThWmPHWzk4DjQeUnbFLWGroI2wGdrjzbIc3Q9miD6WaVupQd1WvaN/1DtENT8Wd2lscWiKudScSlBbH9f++KiLJqg+GQMn4NnZWJPsGqUyGVfYaJNsk+jjCGpYDK8EjKz6pm4S2dqNEFOZyMq+tjSTgoyaKuHEGqjbon4THkGPtDlRxs0pqY88WmZscZ6UK0+a3mB9SZHD07f1HdO1+bCmR1KxPakYSOm0QL3KwLg0VchY4/prX3kxkYIGYrVQ82+oXKZJOzQgsrrx1NBX47YA5bF16xTAFmE6Dxq3Q2s6WZOSpvsPeIPomuS0jcWww9a0B6qX452pWI0MFUN/U9/vEG5T68WG6GFNXAmHX4WKxXKwFk4p8w3fQL0W0pCC+qYz1OtpU9/Wt7bpGlK6lH2b9OxsTD5r5bvyQ8V6TTFXQFSlYC9UbXTOFP8HAAD//7vrjJYAAAAGSURBVAMA7jZwIlp7/FUAAAAASUVORK5CYII=" alt="شعار تطبيق حِسبة HESBA" width="44" height="44">
-        <div>
-          <div class="brand-name"><span lang="ar">حِسبة HESBA</span><span lang="en" hidden>HESBA</span></div>
-          <div class="brand-tagline"><span lang="ar">إدارة المتاجر والأعمال</span><span lang="en" hidden>Retail and Business Management</span></div>
-        </div>
-      </div>
-      <button class="language-switch" id="languageSwitch" type="button" aria-label="Switch language">English</button>
-    </div>
-  </header>
-
-  <section class="hero">
-    <h1><span lang="ar">سياسة الخصوصية</span><span lang="en" hidden>Privacy Policy</span></h1>
-    <p><span lang="ar">توضح هذه السياسة كيفية التعامل مع البيانات عند استخدام تطبيق حِسبة HESBA.</span><span lang="en" hidden>This policy explains how data is handled when you use the HESBA application.</span></p>
-    <div class="meta">
-      <span><span lang="ar">آخر تحديث: 27 ديسمبر 2026</span><span lang="en" hidden>Last updated: December 27, 2026</span></span>
-      <span><span lang="ar">الاسم التجاري: حِسبة HESBA</span><span lang="en" hidden>Application name: HESBA</span></span>
-      <span>Package: mena.tech.hesba</span>
-    </div>
-  </section>
-
-  <main>
-    <article class="policy-section">
-      <h2><span lang="ar">1. مقدمة</span><span lang="en" hidden>1. Introduction</span></h2>
-      <p><span lang="ar">حِسبة HESBA تطبيق مستقل لإدارة المتاجر، يقدمه المطور MENA Afefe Fawze Naguib لمساعدة المستخدمين على تنظيم المنتجات والمخزون والعملاء والموردين والفواتير والمصروفات والتقارير. تنطبق هذه السياسة على استخدامك للتطبيق على نظام Android وعلى المعلومات التي يتعامل معها التطبيق وخدماته الإعلانية.</span><span lang="en" hidden>HESBA is an independent retail management application developed by MENA Afefe Fawze Naguib to help users organize products, inventory, customers, suppliers, invoices, expenses, and reports. This policy applies to your use of the Android application and to the information handled by the app and its advertising services.</span></p>
-      <p><span lang="ar">باستخدام التطبيق، يقر المستخدم بأنه قرأ هذه السياسة وفهم كيفية معالجة البيانات ووحدة التخزين المحلية وخدمات الأطراف الثالثة.</span><span lang="en" hidden>By using the application, you acknowledge that you have read this policy and understand how data processing, local storage, and third-party services are handled.</span></p>
-    </article>
-
-    <article class="policy-section">
-      <h2><span lang="ar">2. المعلومات التي نجمعها</span><span lang="en" hidden>2. Information We Collect</span></h2>
-      <p><span lang="ar">يجمع التطبيق ويخزن البيانات التجارية التي يدخلها المستخدم، ويستخدم بعض خوادم الإعلانات ومعالجتها بحسب سلوك الإعلان داخل التطبيق. لا تقدم هذه السياسة ادعاء بأن بيانات المتجر تُرفع إلى خوادم المطور، إذ أن الكود المتاح حاليًا يستخدم قاعدة بيانات SQLite على الجهاز ولا يحتوي على خادم خلفي خاص بالمطور.</span><span lang="en" hidden>The app collects and stores business data entered by the user and may interact with advertising providers when ads are displayed or loaded. This policy does not claim that store data is uploaded to developer-operated servers, as the current code uses an SQLite database on the device and contains no identified developer-operated backend.</span></p>
-      <p><span lang="ar">قد تتعامل مزودات الإعلانات مع معلومات تقنية، مثل معلومات الجهاز، وعنوان الشبكة العام التقريبي، ومعرّفات الإعلان، وتاريخ الإعلانات، وفقًا لسياسات كل مزود وإعدادات الخصوصية المتاحة للمستخدم.</span><span lang="en" hidden>Advertising providers may process technical information such as device information, approximate network information, advertising identifiers, and ad interactions, in accordance with each provider's policies and the privacy settings available to the user.</span></p>
-    </article>
-
-    <article class="policy-section">
-      <h2><span lang="ar">3. المعلومات المخزنة محليًا على الجهاز</span><span lang="en" hidden>3. Information Stored Locally on Your Device</span></h2>
-      <p><span lang="ar">يستخدم التطبيق قاعدة بيانات SQLite محلية لتخزين بيانات المتجر. قد تتضمن قاعدة البيانات بيانات المنتجات والمخزون والعملاء والموردين والفواتير والمبيعات والمشتريات والمرتجعات والمصروفات والمدفوعات وسجل حركة المخزون والتقارير المحلية.</span><span lang="en" hidden>The application uses a local SQLite database to store store data. The database may contain products, inventory, customers, suppliers, invoices, sales, purchases, returns, expenses, payments, stock movements, and local reports.</span></p>
-      <p><span lang="ar">قد تحتوي النسخة الاحتياطية ZIP على نسخة قاعدة البيانات والمرفقات المسجلة داخل التطبيق. تتم عملية إنشاء النسخة واختيار مكان حفظها واستعادتها من خلال نشاطات المستخدم، ولا يوجد استعراض حالي لنقل هذه النسخة إلى سحابة مملوكة للمطور.</span><span lang="en" hidden>A ZIP backup may contain a copy of the database and attachments registered within the app. Backup creation, destination selection, and restoration are initiated by the user. The current code does not show a transfer of these backups to a developer-operated cloud service.</span></p>
-    </article>
-
-    <article class="policy-section">
-      <h2><span lang="ar">4. المعلومات الشخصية والتجارية</span><span lang="en" hidden>4. Personal and Business Information</span></h2>
-      <p><span lang="ar">قد يدخل المستخدم في التطبيق أسماء جهات التعامل، وأرقام الهاتف أو بيانات الاتصال، وبيانات المدفوعات والأرصدة، ومعلومات الفواتير والمصروفات، وتفاصيل المنتجات والمرفقات. هذه البيانات تظل خاضعة لاختيار المستخدم وتخزينها وتشغيلها داخل التطبيق ما لم يعمد المستخدم إلى مشاركتها أو تصديرها يدويًا.</span><span lang="en" hidden>The user may enter contact names, phone numbers or contact details, payment and balance records, invoice and expense information, product details, and attachments. These data remain subject to the user's choices and to local app storage unless the user manually exports or shares them.</span></p>
-      <p><span lang="ar">يستخدم التطبيق الوصول إلى الكاميرا لمسح الباركود وكذلك لاختيار صور المرفقات بالاعتماد على المكتبات والتدفقات المتاحة في التطبيق. لا تُرسل صور الكاميرا تلقائيًا إلى المطور عبر أي مسار مؤكد في الكود.</span><span lang="en" hidden>The app uses camera access to scan barcodes and may use camera or gallery selection for attachments through available app workflows. Camera images are not automatically sent to the developer through any processing path identified in the code.</span></p>
-    </article>
-
-    <article class="policy-section">
-      <h2><span lang="ar">5. خدمات الإعلانات</span><span lang="en" hidden>5. Advertising Services</span></h2>
-      <p><span lang="ar">يعرض التطبيق إعلانات عبر Yandex Mobile Ads وGoogle Mobile Ads (AdMob). قد تجمع مزودات الإعلانات أو تعالج البيانات اللازمة لتشغيل الإعلانات وقياس الأداء ومنع الاحتيال وتحسين جودة الخدمة. لا يتحكم المطور في تفاصيل الجمع التي يجريها مزود الإعلان.</span><span lang="en" hidden>The application displays advertisements through Yandex Mobile Ads and Google Mobile Ads (AdMob). Advertising providers may collect or process data necessary to serve ads, measure performance, prevent fraud, and improve service quality. The developer does not control the providers' detailed collection practices.</span></p>
-      <p><span lang="ar">قد يستمر مزودو الإعلانات في معالجة المعلومات وفق سياساتهم حتى عندما لا تكون بيانات المتجر التجارية مخصصة لهم.</span><span lang="en" hidden>Advertising providers may continue to process information under their own policies even where your business records are not disclosed to them.</span></p>
-    </article>
-
-    <article class="policy-section">
-      <h2><span lang="ar">6. إعلانات Yandex</span><span lang="en" hidden>6. Yandex Ads</span></h2>
-      <p><span lang="ar">إعلانات Yandex هي شبكة الإعلانات النشطة حاليًا في إعدادات التطبيق. يستخدم التطبيق Yandex Mobile Ads لعرض إعلان بانر وإعلان عند فتح التطبيق. عند تحميل أو عرض الإعلان قد يتعامل مزود Yandex مع معلومات الجهاز والإعلان ومعرّفاتها وتاريخ التفاعل وفق شروطه وسياسة الخصوصية.</span><span lang="en" hidden>Yandex Ads is the currently active advertising network in the application configuration. The app uses Yandex Mobile Ads for a banner ad and an app-open ad. When an ad is loaded or displayed, Yandex may process device and advertising information, identifiers, and interaction data under its own terms and privacy policy.</span></p>
-      <p><span lang="ar">لمعلومات مزود Yandex وخياراته: <strong>قدّم الرابط الرسمي الذي تعتمد عليه عند نشر التطبيق</strong>.</span><span lang="en" hidden>For Yandex's official provider information and choices: <strong>add the applicable official link before publication</strong>.</span></p>
-    </article>
-
-    <article class="policy-section">
-      <h2><span lang="ar">7. إعلانات Google Mobile Ads (AdMob)</span><span lang="en" hidden>7. Google Mobile Ads (AdMob)</span></h2>
-      <p><span lang="ar">يتضمن التطبيق تهيئة AdMob SDK ومعرّف تطبيق Google AdMob ووحدات إعلان للبانر والإعلانات الافتتاحية. قد يستخدم AdMob معرّفات الجهاز والإعلانات والمعلومات التقنية اللازمة لتقديم الإعلانات وقياسها وحماية المنصة من سوء الاستخدام.</span><span lang="en" hidden>The app includes Google Mobile Ads SDK configuration, a Google AdMob application ID, and ad units for banner and app-open advertisements. AdMob may use device and advertising identifiers and technical information needed to deliver ads, measure activity, and protect the platform.</span></p>
-      <p><span lang="ar">لمزيد من المعلومات العامة عن سياسات Google الإعلانية، يمكن مراجعة صفحة سياسة خصوصية Google وصفحات إعدادات الإعلانات التي تقدمها Google قبل نشر التطبيق.</span><span lang="en" hidden>For general Google advertising policy information, review Google's privacy policy and advertising settings pages before publishing the app.</span></p>
-    </article>
-
-    <article class="policy-section">
-      <h2><span lang="ar">8. المعرّفات الإعلانية ومعلومات الجهاز</span><span lang="en" hidden>8. Advertising Identifiers and Device Information</span></h2>
-      <p><span lang="ar">قد تتلقى خدمات الإعلانات معرّف الإعلان الخاص بالجهاز، ومعلومات النظام والإصدار، وحالة الاتصال، وبيانات الاستخدام المرتبطة بطلبات الإعلانات. لا يجمع المطور مباشرةً، كما ورد في الكود المتحقق منه حاليًا، بيانات GPS أو الموقع أو جهات الاتصال أو التسجيلات الصوتية أو الرسائل النصية الشخصية.</span><span lang="en" hidden>Advertising services may receive the device advertising identifier, system and app version information, connectivity status, and usage data associated with ad requests. Based on the currently verified code, the developer does not directly collect GPS or location data, contacts, audio recordings, or personal text messages.</span></p>
-      <p><span lang="ar">يمكن للمستخدم مراجعة إعدادات الخصوصية والإعلانات بجهازه، بما فيها خيارات تخصيص الإعلانات أو إعادة تعيين المعرّف الإعلاني، وفقًا لإصدار Android وإعدادات الجهاز المتاحة.</span><span lang="en" hidden>You can review the device's privacy and advertising settings, including ad personalization choices or resetting the advertising identifier, subject to your Android version and device options.</span></p>
-    </article>
-
-    <article class="policy-section">
-      <h2><span lang="ar">9. كيف نستخدم المعلومات</span><span lang="en" hidden>9. How We Use Information</span></h2>
-      <ul>
-        <li><span lang="ar">تشغيل ميزات إدارة المتجر والفواتير والمخزون والمصروفات والتقارير.</span><span lang="en" hidden>Operate store, invoice, inventory, expense, and reporting features.</span></li>
-        <li><span lang="ar">توفير النسخ الاحتياطي والاستعادة والتصدير أو المشاركة التي يطلبها المستخدم.</span><span lang="en" hidden>Provide backup, restore, export, and sharing functions requested by the user.</span></li>
-        <li><span lang="ar">تشغيل مسح الباركود واختيار الصور للمرفقات.</span><span lang="en" hidden>Enable barcode scanning and image selection for attachments.</span></li>
-        <li><span lang="ar">تشغيل الإعلانات وعرضها وقياس تفاعلاتها بواسطة مزودي الإعلانات.</span><span lang="en" hidden>Serve, display, and measure advertisements through the advertising providers.</span></li>
-      </ul>
-    </article>
-
-    <article class="policy-section">
-      <h2><span lang="ar">10. تخزين البيانات وأمانها</span><span lang="en" hidden>10. Data Storage and Security</span></h2>
-      <p><span lang="ar">تُحفظ بيانات التطبيق الأساسية في قاعدة بيانات SQLite داخل مساحة تخزين جهاز المستخدم. يمكن للمستخدم تصدير نسخة ZIP مشفرة بكلمة داخلية برمجية مستخدمة في نسخ التطبيق؛ ويظل المستخدم مسؤولًا عن حماية الجهاز ومكان النسخة وسلطة الوصول إليه.</span><span lang="en" hidden>Core app data is saved in a SQLite database within the user's device storage. The app can export a ZIP backup protected with an application-defined password. The user remains responsible for securing the device, backup location, and access permissions.</span></p>
-      <p><span lang="ar">تُبذل جهود معقولة لحماية تدفق البيانات داخل التطبيق، لكن لا توجد طريقة آمنة بنسبة 100% لنقل أو تخزين البيانات على جهاز المستخدم. ويجب تجنب مشاركة النسخ الاحتياطية مع جهات غير موثوقة.</span><span lang="en" hidden>Reasonable efforts are made to protect data handled within the app, but no method of device storage or transfer is completely secure. Backups should not be shared with untrusted parties.</span></p>
-    </article>
-
-    <article class="policy-section">
-      <h2><span lang="ar">11. مشاركة البيانات مع أطراف ثالثة</span><span lang="en" hidden>11. Data Sharing with Third Parties</span></h2>
-      <p><span lang="ar">لا يُشار إلى تبادل حالي بين بيانات المتجر وقاعدة خارجية يملكها المطور في الكود المتحقق منه. قد تتم مشاركة بيانات إعلانية أو معلومات تقنية مع Yandex وGoogle وفق تفعيل الشبكة الإعلانية وطلب تشغيل الإعلانات.</span><span lang="en" hidden>No current exchange between store data and a developer-operated external database is identified in the verified code. Advertising data or technical information may be shared with Yandex and Google according to the active advertising network and ad requests.</span></p>
-      <p><span lang="ar">إذا استخدم المستخدم ميزات المشاركة أو الإرسال عبر أنظمة أخرى، فإن انتقال البيانات يخضع لسياسة التطبيق المستهدف ولخيارات المستخدم.</span><span lang="en" hidden>If the user uses sharing or sending features through external apps, transfer of data is governed by the selected application and the user's choices.</span></p>
-    </article>
-
-    <article class="policy-section">
-      <h2><span lang="ar">12. الاحتفاظ بالبيانات وحذفها</span><span lang="en" hidden>12. Data Retention and Deletion</span></h2>
-      <p><span lang="ar">تظل بيانات SQLite والمتاجر والمرفقات محفوظة على الجهاز حتى يقوم المستخدم بحذفها داخل التطبيق، أو بحذف بيانات التطبيق من إعدادات Android، أو بإلغاء تثبيت التطبيق. لا يمكن حذف النسخ الاحتياطية التي حفظها المستخدم خارج التطبيق إلا من مكان حفظها، أو من مزود التخزين الذي اختاره المستخدم.</span><span lang="en" hidden>SQLite store data and attachments remain on the device until the user deletes them in the app, clears app data through Android settings, or uninstalls the app. Backups saved outside the app can only be deleted from their storage location or by the selected storage provider.</span></p>
-      <p><span lang="ar">فترات الاحتفاظ ومعالجة حذف بيانات مزودي الإعلانات تخضع للسياسات والإعدادات الخاصة بمزودي الإعلانات، وليس فقط لمكتبة التطبيق المحلية.</span><span lang="en" hidden>Retention periods and deletion processing for advertising provider data are governed by the providers' policies and settings, not solely by the app's local database.</span></p>
-    </article>
-
-    <article class="policy-section">
-      <h2><span lang="ar">13. حقوق المستخدم</span><span lang="en" hidden>13. User Rights</span></h2>
-      <p><span lang="ar">يمكن للمستخدم الاستعلام عن البيانات المخزنة، وتعديلها أو حذفها داخل التطبيق، وتصدير نسخة احتياطية، أو حذف بيانات التطبيق نهائيًا عبر إعدادات Android. كما يمكن للمستخدم طلب توضيح البيانات التي عالجها المطور أو تحديد أي بيانات شاركت مع مزود إعلاني من خلال وسيلة التواصل المبينة في هذه الصفحة.</span><span lang="en" hidden>The user may review, edit, or delete locally stored data through the app, export a backup, or remove all app data through Android settings. The user may also request clarification about data processed by the developer or advertising providers through the contact method listed on this page.</span></p>
-      <p><span lang="ar">لطلب حذف البيانات المحلية، يمكن استخدام خيارات الحذف داخل التطبيق أو حذف بيانات التطبيق وإلغاء تثبيته. لطلب حذف بيانات خارج الجهاز، يجب تواصل المطور أولًا لتحديد ما إذا كانت هذه البيانات موجودة فعليًا عنده، مع توضيح الشريحة أو الخدمة المعنية.</span><span lang="en" hidden>To delete local data, use deletion options in the app or clear app data and uninstall it. To request deletion of data outside the device, contact the developer first so they can determine whether such data exists and identify the relevant service or feature.</span></p>
-    </article>
-
-    <article class="policy-section">
-      <h2><span lang="ar">14. خصوصية الأطفال</span><span lang="en" hidden>14. Children's Privacy</span></h2>
-      <p><span lang="ar">التطبيق موجّه لإدارة المتاجر والأعمال، وليس إلى الأطفال الصغار عمومًا. لا يهدف المطور إلى جمع بيانات معرفة شخصية من الأطفال بصورة مباشرة، إلا أن مزودي الإعلانات قد يطبقون تعاملاتهم الخاصة وفق فئات العمر ومجموعات الإعلانات وشروط المتجر.</span><span lang="en" hidden>The app is intended for retail and business management and is not generally directed to young children. The developer does not intend to directly collect personal information from children. Advertising providers nevertheless apply their own practices according to applicable age categories and store requirements.</span></p>
-      <p><span lang="ar">إذا علم المستخدم أو ولي الأمر بوجود معلومات شخصية دخلها طفل في التطبيق أو بيانات خارج الجهاز تخصه، فعليه التواصل مع المطور لمعرفة خطوات المعالجة والحذف المتاحة.</span><span lang="en" hidden>If a user or parent becomes aware that a child entered personal information into the app or that related off-device data exists, they should contact the developer to determine available review and deletion actions.</span></p>
-    </article>
-
-    <article class="policy-section">
-      <h2><span lang="ar">15. خدمات وروابط الأطراف الثالثة</span><span lang="en" hidden>15. Third-Party Services and Links</span></h2>
-      <p><span lang="ar">قد يتضمن التطبيق Yandex Ads وGoogle Mobile Ads، والواجهات الخارجية التي يختار المستخدم فتحها للمشاركة أو التصدير. تسري سياسات الخصوصية الخاصة بهذه الأطراف على بياناتها ومعالجتها، وتستمر مسؤولية المستخدم في مراجعة إعدادات كل طرف قبل استخدامه.</span><span lang="en" hidden>The app may include Yandex Ads and Google Mobile Ads, as well as external interfaces selected by the user for sharing or exporting. The privacy policies of those parties apply to their data and processing, and the user should review each party's settings before use.</span></p>
-    </article>
-
-    <article class="policy-section">
-      <h2><span lang="ar">16. العمل دون اتصال بالإنترنت</span><span lang="en" hidden>16. Offline Functionality</span></h2>
-      <p><span lang="ar">الوظائف الرئيسية للتخزين وإدارة الفواتير والمنتجات والمصروفات والتقارير تعتمد على قاعدة SQLite المحلية ويمكن تشغيلها دون اتصال بالإنترنت. قد تتطلب الإعلانات اتصالًا بالإنترنت، وقد يتطلب التصدير والمشاركة تطبيقًا أو خدمة خارجية عند استخدامها.</span><span lang="en" hidden>Core storage and management functions for products, invoices, expenses, and reports rely on the local SQLite database and can operate offline. Advertising may require an internet connection, and export or sharing may require a selected external app or service.</span></p>
-    </article>
-
-    <article class="policy-section">
-      <h2><span lang="ar">17. تغييرات سياسة الخصوصية</span><span lang="en" hidden>17. Changes to This Privacy Policy</span></h2>
-      <p><span lang="ar">قد يتم تحديث هذه السياسة عند تغيير ميزات التطبيق، أو التخزين، أو مزودي الإعلانات، أو المتطلبات القانونية. سيظهر تاريخ آخر تحديث في أعلى الصفحة، ويُنصح بمراجعة النسخة المنشورة عند كل تحديث مهم.</span><span lang="en" hidden>This policy may be updated when app features, storage practices, advertising providers, or legal requirements change. The last-updated date appears at the top of this page. Users are encouraged to review the published version whenever a material update is made.</span></p>
-    </article>
-
-    <article class="policy-section">
-      <h2><span lang="ar">18. معلومات التواصل</span><span lang="en" hidden>18. Contact Information</span></h2>
-      <p><span lang="ar">للاستفسار عن الخصوصية أو ممارسة الحقوق المتعلقة بالبيانات أو طلب توضيح البيانات المعالجة، يمكن التواصل مع المطور باستخدام وسيلة التواصل التي يضاف تأكيدها قبل النشر.</span><span lang="en" hidden>For privacy questions, data rights requests, or clarification about processed data, contact the developer using the contact method that must be confirmed before publication.</span></p>
-      <div class="contact-details">
-        <div class="contact-card"><strong><span lang="ar">المطور</span><span lang="en" hidden>Developer</span></strong>MENA Afefe Fawze Naguib</div>
-        <div class="contact-card"><strong><span lang="ar">نوع المطور</span><span lang="en" hidden>Developer type</span></strong><span lang="ar">مطور برمجيات مستقل / مستقل بالعمل الحر</span><span lang="en" hidden>Independent Software Developer / Freelancer</span></div>
-        <div class="contact-card"><strong><span lang="ar">البريد الإلكتروني</span><span lang="en" hidden>Email</span></strong>[<span lang="ar">سيتم التأكيد وإضافته قبل النشر</span><span lang="en" hidden>To be confirmed and added before publication</span>]</div>
-        <div class="contact-card"><strong><span lang="ar">التطبيق</span><span lang="en" hidden>Application</span></strong>HESBA / حِسبة &nbsp;|&nbsp; mena.tech.hesba</div>
-        <div class="contact-card"><strong><span lang="ar">الموقع العام</span><span lang="en" hidden>Public website</span></strong>[<span lang="ar">عنوان GitHub Pages سيضاف بعد النشر</span><span lang="en" hidden>GitHub Pages URL to be added after publication</span>]</div>
-      </div>
-      <div class="notice">
-        <span lang="ar">ملاحظة: لا يزال عنوان البريد ورابط سياسة الخصوصية العام بحاجة إلى تأكيد قبل استخدام الصفحة تجاريًا أو تقديمها لمتجر التطبيقات.</span>
-        <span lang="en" hidden>Note: The email address and the public privacy-policy URL still need confirmation before commercial use or submission to app stores.</span>
-      </div>
-    </article>
-  </main>
-
-  <footer>
-    <span lang="ar">© 2026 MENA Afefe Fawze Naguib. جميع الحقوق محفوظة لتطبيق حِسبة HESBA.</span>
-    <span lang="en" hidden>© 2026 MENA Afefe Fawze Naguib. All rights reserved for HESBA.</span>
-  </footer>
-
-  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
-
-  <script>
-    (function () {
-      var html = document.documentElement;
-      var switchButton = document.getElementById('languageSwitch');
-      var backToTop = document.getElementById('backToTop');
-
-      function setLanguage(language) {
-        var isArabic = language === 'ar';
-        html.lang = isArabic ? 'ar' : 'en';
-        html.dir = isArabic ? 'rtl' : 'ltr';
-        document.title = isArabic ? 'سياسة الخصوصية | حِسبة HESBA' : 'Privacy Policy | HESBA';
-        document.querySelectorAll('[lang="ar"]').forEach(function (element) {
-          element.hidden = !isArabic;
-        });
-        document.querySelectorAll('[lang="en"]').forEach(function (element) {
-          element.hidden = isArabic;
-        });
-        switchButton.textContent = isArabic ? 'English' : 'العربية';
-        switchButton.setAttribute('aria-label', isArabic ? 'Switch to English' : 'التبديل إلى العربية');
-      }
-
-      switchButton.addEventListener('click', function () {
-        setLanguage(html.lang === 'ar' ? 'en' : 'ar');
-      });
-
-      backToTop.addEventListener('click', function () {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      });
-
-      window.addEventListener('scroll', function () {
-        backToTop.classList.toggle('visible', window.scrollY > 320);
-      }, { passive: true });
-
-      setLanguage('ar');
-    }());
-  </script>
+<header class="topbar"><div class="topbar-inner">
+<div class="brand"><img class="mark" src="data:image/webp;base64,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" alt="شعار حِسبة HESBA" width="54" height="54"><div><div class="brand-name"><span lang="ar">حِسبة HESBA</span><span lang="en" hidden>HESBA</span></div><div class="tagline"><span lang="ar">إدارة المتاجر والأعمال</span><span lang="en" hidden>Retail and Business Management</span></div></div></div>
+<button class="lang" id="languageSwitch" type="button">English</button>
+</div></header>
+<section class="hero">
+<h1><span lang="ar">سياسة الخصوصية</span><span lang="en" hidden>Privacy Policy</span></h1>
+<p><span lang="ar">توضح هذه السياسة كيفية التعامل مع البيانات عند استخدام تطبيق حِسبة HESBA.</span><span lang="en" hidden>This policy explains how information is handled when you use HESBA.</span></p>
+<div class="meta"><span><span lang="ar">آخر تحديث: 27 ديسمبر 2026</span><span lang="en" hidden>Last updated: December 27, 2026</span></span><span>Package: mena.tech.hesba</span></div>
+</section>
+<main>
+<article class="section"><h2><span lang="ar">1. مقدمة</span><span lang="en" hidden>1. Introduction</span></h2>
+<p><span lang="ar">حِسبة HESBA تطبيق لإدارة المتاجر والأعمال، يقدمه المطور MENA Afefe Fawze Naguib لمساعدة المستخدمين على تنظيم المنتجات والمخزون والعملاء والموردين والفواتير والمصروفات والتقارير. توضح هذه السياسة أنواع المعلومات التي قد يتعامل معها التطبيق وخدمات الأطراف الثالثة المرتبطة به.</span><span lang="en" hidden>HESBA is a retail and business management application developed by MENA Afefe Fawze Naguib. It helps users manage products, inventory, customers, suppliers, invoices, expenses, and reports. This policy explains the types of information the app and its third-party services may process.</span></p></article>
+<article class="section"><h2><span lang="ar">2. المعلومات التي يدخلها المستخدم</span><span lang="en" hidden>2. Information You Enter</span></h2>
+<p><span lang="ar">قد يدخل المستخدم بيانات تجارية وشخصية داخل التطبيق، مثل أسماء العملاء والموردين وأرقام الهواتف وبيانات الاتصال والمنتجات والأسعار والكميات والفواتير والمبيعات والمشتريات والمرتجعات والمصروفات والمدفوعات والأرصدة والمرفقات. تُستخدم هذه المعلومات لتشغيل وظائف التطبيق التي يختارها المستخدم.</span><span lang="en" hidden>You may enter business and personal information such as customer and supplier names, phone numbers, contact details, products, prices, quantities, invoices, sales, purchases, returns, expenses, payments, balances, and attachments. This information is used to provide the app features you choose.</span></p></article>
+<article class="section"><h2><span lang="ar">3. التخزين المحلي والنسخ الاحتياطي</span><span lang="en" hidden>3. Local Storage and Backups</span></h2>
+<p><span lang="ar">يستخدم التطبيق قاعدة بيانات SQLite محلية على جهاز المستخدم لتخزين بيانات المتجر. تظل البيانات المحلية على الجهاز ما لم يقم المستخدم بتصديرها أو مشاركتها باستخدام وظيفة متاحة في التطبيق أو نظام التشغيل. قد تتضمن النسخ الاحتياطية التي ينشئها المستخدم قاعدة البيانات والمرفقات. يتحمل المستخدم مسؤولية حفظ النسخ الاحتياطية في مكان آمن.</span><span lang="en" hidden>The app uses a local SQLite database on the user's device. Data remains on the device unless the user exports or shares it. Backups created by the user may include the database and attachments. Users are responsible for keeping backups in a secure location.</span></p></article>
+<article class="section"><h2><span lang="ar">4. خدمات الإعلانات</span><span lang="en" hidden>4. Advertising Services</span></h2>
+<p><span lang="ar">قد يستخدم التطبيق خدمات إعلانية من أطراف ثالثة، بما في ذلك Yandex Ads وGoogle Mobile Ads (AdMob)، وفقًا لإعدادات النسخة المنشورة. عند تحميل الإعلانات أو عرضها أو التفاعل معها، قد تعالج هذه الجهات معلومات تقنية أو معرّفات إعلانية أو بيانات تفاعل وفق سياساتها الخاصة. تخضع معالجة البيانات بواسطة مزودي الإعلانات لسياسات الخصوصية والشروط الخاصة بكل مزود.</span><span lang="en" hidden>The app may use third-party advertising services, including Yandex Ads and Google Mobile Ads (AdMob), depending on the published configuration. When ads are loaded, displayed, or interacted with, these providers may process technical information, advertising identifiers, or interaction data under their own policies.</span></p></article>
+<article class="section"><h2><span lang="ar">5. معلومات الجهاز والبيانات التقنية</span><span lang="en" hidden>5. Device and Technical Information</span></h2>
+<p><span lang="ar">قد تتلقى خدمات الإعلانات معلومات تقنية لازمة لتقديم الإعلانات وقياسها وحماية خدماتها، مثل نوع الجهاز وإصدار النظام ومعلومات الاتصال ومعرّفات الإعلانات وبيانات التفاعل. تختلف المعلومات التي تتم معالجتها بحسب الخدمة وإعدادات الجهاز.</span><span lang="en" hidden>Advertising services may receive technical information needed to deliver and measure ads, such as device type, operating system version, connectivity information, advertising identifiers, and ad interaction data. Processing depends on the service and device settings.</span></p></article>
+<article class="section"><h2><span lang="ar">6. أذونات التطبيق</span><span lang="en" hidden>6. App Permissions</span></h2>
+<p><span lang="ar">قد يطلب التطبيق أذونات نظام لازمة لميزات يختار المستخدم تشغيلها، مثل استخدام الكاميرا لمسح الباركود أو اختيار الصور والمرفقات أو حفظ الملفات ومشاركتها. يمكن إدارة الأذونات أو إلغاؤها من إعدادات نظام التشغيل، وقد يؤدي ذلك إلى عدم عمل بعض الميزات المرتبطة بها.</span><span lang="en" hidden>The app may request permissions needed for features you choose, such as camera access for barcode scanning, selecting images and attachments, or saving and sharing files. Permissions can be managed or revoked in system settings, although related features may then be unavailable.</span></p></article>
+<article class="section"><h2><span lang="ar">7. كيفية استخدام المعلومات</span><span lang="en" hidden>7. How Information Is Used</span></h2>
+<ul><li><span lang="ar">تشغيل ميزات إدارة المتجر والمنتجات والمخزون والفواتير.</span><span lang="en" hidden>Provide store, product, inventory, and invoice management features.</span></li><li><span lang="ar">إدارة العملاء والموردين والمصروفات والمدفوعات والتقارير.</span><span lang="en" hidden>Manage customers, suppliers, expenses, payments, and reports.</span></li><li><span lang="ar">إنشاء النسخ الاحتياطية واستعادتها أو تصدير البيانات بناءً على طلب المستخدم.</span><span lang="en" hidden>Create and restore backups or export data at the user's request.</span></li><li><span lang="ar">تشغيل الإعلانات وقياسها من خلال مزودي الإعلانات عند تفعيلها.</span><span lang="en" hidden>Serve and measure advertisements through providers when enabled.</span></li></ul></article>
+<article class="section"><h2><span lang="ar">8. مشاركة المعلومات</span><span lang="en" hidden>8. Sharing Information</span></h2>
+<p><span lang="ar">لا يبيع المطور بيانات المتجر التي يدخلها المستخدم. قد تتم معالجة معلومات تقنية وإعلانية بواسطة مزودي الإعلانات لتقديم خدماتهم. وإذا اختار المستخدم تصدير البيانات أو مشاركتها مع تطبيق أو جهة أخرى، فإن عملية المشاركة تخضع لاختياره وسياسة الجهة المستقبلة.</span><span lang="en" hidden>The developer does not sell store data entered by users. Technical and advertising information may be processed by advertising providers. If users choose to export or share data with another app or party, that sharing is subject to their choice and the recipient's policies.</span></p></article>
+<article class="section"><h2><span lang="ar">9. الاحتفاظ بالبيانات وحذفها</span><span lang="en" hidden>9. Data Retention and Deletion</span></h2>
+<p><span lang="ar">تظل البيانات المخزنة محليًا على الجهاز حتى يقوم المستخدم بحذفها من داخل التطبيق، أو حذف بيانات التطبيق من إعدادات Android، أو إلغاء تثبيت التطبيق. أما النسخ الاحتياطية المحفوظة خارج التطبيق فيجب حذفها من موقع التخزين الذي اختاره المستخدم.</span><span lang="en" hidden>Locally stored data remains on the device until deleted in the app, cleared through Android settings, or removed by uninstalling the app. Backups saved outside the app must be deleted from their selected storage location.</span></p></article>
+<article class="section"><h2><span lang="ar">10. أمن المعلومات</span><span lang="en" hidden>10. Information Security</span></h2>
+<p><span lang="ar">يتخذ المطور خطوات معقولة للمحافظة على سلامة التطبيق، لكن لا توجد وسيلة تخزين أو نقل إلكتروني آمنة بصورة مطلقة. يُنصح باستخدام قفل للجهاز، وحفظ النسخ الاحتياطية في مكان موثوق، وعدم مشاركة النسخ الاحتياطية مع أشخاص غير موثوقين.</span><span lang="en" hidden>The developer takes reasonable steps to maintain app security, but no electronic storage or transmission method is completely secure. Users are encouraged to protect their devices and keep backups in a trusted location.</span></p></article>
+<article class="section"><h2><span lang="ar">11. خصوصية الأطفال</span><span lang="en" hidden>11. Children's Privacy</span></h2>
+<p><span lang="ar">التطبيق مخصص لإدارة المتاجر والأعمال وليس موجّهًا للأطفال. لا يقصد المطور جمع معلومات شخصية من الأطفال عن علم. إذا كنت تعتقد أن طفلًا قد زوّد التطبيق بمعلومات شخصية، يرجى التواصل عبر البريد الموضح أدناه.</span><span lang="en" hidden>The app is intended for retail and business management and is not directed at children. The developer does not knowingly intend to collect personal information from children. If you believe a child has provided personal information, please contact us using the email below.</span></p></article>
+<article class="section"><h2><span lang="ar">12. خدمات وروابط الأطراف الثالثة</span><span lang="en" hidden>12. Third-Party Services and Links</span></h2>
+<p><span lang="ar">قد يتكامل التطبيق مع خدمات أطراف ثالثة، بما في ذلك خدمات الإعلانات أو تطبيقات المشاركة والتصدير التي يختار المستخدم استخدامها. لا يتحكم المطور في ممارسات الخصوصية الخاصة بهذه الجهات، ويُنصح بمراجعة سياساتها قبل استخدام خدماتها.</span><span lang="en" hidden>The app may integrate with third-party services, including advertising and sharing or export apps selected by the user. The developer does not control their privacy practices. Please review their policies before using their services.</span></p></article>
+<article class="section"><h2><span lang="ar">13. التغييرات على سياسة الخصوصية</span><span lang="en" hidden>13. Changes to This Privacy Policy</span></h2>
+<p><span lang="ar">قد يتم تحديث هذه السياسة عند تغيير ميزات التطبيق أو خدماته أو المتطلبات القانونية. سيتم تحديث تاريخ آخر تعديل في أعلى الصفحة. يُنصح بمراجعة النسخة المنشورة دوريًا.</span><span lang="en" hidden>This policy may be updated when app features, services, or legal requirements change. The last-updated date will be revised at the top of this page. Users are encouraged to review the published version periodically.</span></p></article>
+<article class="section"><h2><span lang="ar">14. معلومات التواصل</span><span lang="en" hidden>14. Contact Information</span></h2>
+<p><span lang="ar">للاستفسارات المتعلقة بسياسة الخصوصية أو البيانات أو طلبات الدعم، يمكنك التواصل مع المطور عبر البريد الإلكتروني التالي:</span><span lang="en" hidden>For questions about this privacy policy, information, or support requests, contact the developer at:</span></p>
+<div class="contacts">
+<div class="contact"><strong><span lang="ar">المطور</span><span lang="en" hidden>Developer</span></strong>MENA Afefe Fawze Naguib</div>
+<div class="contact"><strong><span lang="ar">نوع المطور</span><span lang="en" hidden>Developer type</span></strong><span lang="ar">مطور برمجيات مستقل</span><span lang="en" hidden>Independent Software Developer / Freelancer</span></div>
+<div class="contact"><strong><span lang="ar">البريد الإلكتروني</span><span lang="en" hidden>Email</span></strong><a href="mailto:hesba.teck.support@gmail.com">hesba.teck.support@gmail.com</a></div>
+<div class="contact"><strong><span lang="ar">التطبيق</span><span lang="en" hidden>Application</span></strong>HESBA / حِسبة | mena.tech.hesba</div>
+<div class="contact"><strong><span lang="ar">رابط سياسة الخصوصية</span><span lang="en" hidden>Privacy Policy URL</span></strong><a href="https://mnaguib2.github.io/hesba-privacy/">https://mnaguib2.github.io/hesba-privacy/</a></div>
+</div></article>
+</main>
+<footer><span lang="ar">© 2026 MENA Afefe Fawze Naguib. جميع الحقوق محفوظة لتطبيق حِسبة HESBA.</span><span lang="en" hidden>© 2026 MENA Afefe Fawze Naguib. All rights reserved for HESBA.</span></footer>
+<button id="top" type="button" aria-label="Back to top">↑</button>
+<script>
+(function(){
+  var root=document.documentElement;
+  var langButton=document.getElementById('languageSwitch');
+  var topButton=document.getElementById('top');
+  function setLanguage(language){
+    var ar=language==='ar';
+    root.lang=ar?'ar':'en';
+    root.dir=ar?'rtl':'ltr';
+    document.title=ar?'سياسة الخصوصية | حِسبة HESBA':'Privacy Policy | HESBA';
+    document.querySelectorAll('[lang="ar"]').forEach(function(el){el.hidden=!ar;});
+    document.querySelectorAll('[lang="en"]').forEach(function(el){el.hidden=ar;});
+    langButton.textContent=ar?'English':'العربية';
+    langButton.setAttribute('aria-label',ar?'Switch to English':'التبديل إلى العربية');
+  }
+  langButton.addEventListener('click',function(){setLanguage(root.lang==='ar'?'en':'ar');});
+  topButton.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  window.addEventListener('scroll',function(){topButton.style.display=window.scrollY>320?'block':'none';},{passive:true});
+  setLanguage('ar');
+})();
+</script>
 </body>
 </html>
